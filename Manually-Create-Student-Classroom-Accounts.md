@@ -273,7 +273,7 @@ end
 
 Run the following code on the eduction API to ensure the students are setup and linked to the classrooms and assignments.
 
-```
+``` ruby
 # frozen_string_literal: true
 
 def find_or_create_account(id, login)
