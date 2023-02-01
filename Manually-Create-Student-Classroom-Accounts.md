@@ -106,6 +106,15 @@ end; nil
 # end; nil
 ```
 
+## Setup the classrooms via the Teacher Account
+
+Use the web interface to setup the classrooms
+0. visit https://classroom.zooniverse.org/#/astro-101-with-galaxy-zoo/educators/
+0. login as the Teacher account we created above
+0. Use the forms to create the classrooms you need :)
+
+Note: Logging in as the teacher will setup that account in the education api system.
+
 ## Join student accounts to their classrooms
 
 Run the following code on the panoptes API to ensure the students are joined to the correct classrooms. Note this builds on the output from the create account step above.
